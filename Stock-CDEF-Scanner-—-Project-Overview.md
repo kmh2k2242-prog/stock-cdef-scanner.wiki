@@ -19,6 +19,9 @@ Stock CDEF Scanner는 국내 주식 일봉 데이터를 분석하여 자체 정�
 
 반복적인 차트 탐색 작업을 데이터 기반 스캐닝으로 자동화할 수 있는가?
 
+<img width="377" height="287" alt="image" src="https://github.com/user-attachments/assets/0e7969e0-329c-4e0c-a85f-68e5ea7df344" />
+
+
 초기 구현에서는 가격 데이터의 단순 고점·저점 탐색과 사람이 인식하는 의미 있는 차트 구조 사이에 차이가 발생했다.
 
 이를 해결하기 위해 실제 차트를 기준으로 프로그램의 분석 결과를 반복 검증했고 프로젝트 내부의 독자적인 분석 모델인 CDEF 구조를 발전시켰다.
@@ -62,6 +65,10 @@ Stock CDEF Scanner는 국내 주식 일봉 데이터를 분석하여 자체 정�
                 │ Permissions       │
                 │ Account Status    │
                 └───────────────────┘
+
+<img width="1032" height="627" alt="image" src="https://github.com/user-attachments/assets/cc20a4f8-eb4d-4199-8048-ecb18f08c8e4" />
+
+
 데이터 파이프라인
 
 시스템의 기본 데이터 흐름은 다음과 같다.
@@ -154,6 +161,9 @@ Lifecycle
 Result Viewer
 
 사용자 GUI에서는 분석 결과를 다음 관점으로 확인할 수 있다.
+
+<img width="598" height="475" alt="image" src="https://github.com/user-attachments/assets/6900f075-fb3d-467c-b282-a15b10ab7ce3" />
+
 
 종목
 섹터
@@ -251,6 +261,9 @@ PROGRESS
 RESULT
       ↓
 USER CLIENT
+
+<img width="1201" height="682" alt="image" src="https://github.com/user-attachments/assets/ce14273a-a067-42c1-b1d2-5d8b2fdfcfb8" />
+
 
 SERVER와 USER CLIENT를 물리적으로 분리한 상태에서도 정상적으로 스캔 및 결과 반환이 이루어지는 것을 확인했다.
 
