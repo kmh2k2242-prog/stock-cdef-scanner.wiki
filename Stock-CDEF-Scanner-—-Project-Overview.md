@@ -1,5 +1,8 @@
 프로젝트 개요
 
+<img width="1147" height="928" alt="image" src="https://github.com/user-attachments/assets/49e73288-6039-4c79-829e-07bb8ddd28ab" />
+
+
 Stock CDEF Scanner는 국내 주식 일봉 데이터를 분석하여 자체 정의한 CDEF 패턴 조건을 만족하는 후보 종목을 탐색하고 관리하는 Python 기반 스크리닝 시스템이다.
 
 본 프로젝트는 개인적인 반복 차트 확인 작업을 자동화하는 Python 스크립트에서 출발했다.
