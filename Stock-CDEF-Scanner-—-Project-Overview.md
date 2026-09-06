@@ -4,6 +4,9 @@ Stock CDEF Scanner는 국내 주식 일봉 데이터를 분석하여 자체 정�
 
 본 프로젝트는 개인적인 반복 차트 확인 작업을 자동화하는 Python 스크립트에서 출발했다.
 
+<img width="1096" height="606" alt="image" src="https://github.com/user-attachments/assets/a16a0b3c-c9e9-4b41-999e-248c33223929" />
+
+
 개발 과정에서 단순 후보 검색을 넘어 데이터 수집, 패턴 분석, Lifecycle 관리, 데이터베이스, GUI, 결과 리포트, 사용자 인증, 플랜별 권한 및 서버·클라이언트 분리 구조까지 확장하였다.
 
 핵심 CDEF 판별 방식과 내부 분석 기준은 프로젝트의 비공개 분석 자산이며 본 Public Repository에서는 공개하지 않는다.
